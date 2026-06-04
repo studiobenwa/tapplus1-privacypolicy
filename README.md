@@ -1,1 +1,0 @@
-# tapplus1-privacypolicy
